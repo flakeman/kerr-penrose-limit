@@ -1,5 +1,5 @@
 /-
-  Kerr Ergosphere Penrose Energy Extraction Limit (MATH-155)
+  Kerr Ergosphere Penrose Energy Extraction Limit
   Formalized in Lean 4 without `sorry` and without external axioms.
 -/
 
